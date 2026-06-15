@@ -1,0 +1,46 @@
+.your-detail{
+    margin-left: 30%;
+    margin-top: 10%;
+    width: 300px;
+    height: 300px;
+    right: 30%;
+    border: solid black 1px;
+    background: #1e1e1e;
+    color: white;
+    
+    
+}
+.inner-containner{
+    padding-left: 50px;
+}
+.storage-contaner{
+   border: solid black 1px;
+   width: 40%;
+   height: 50%; 
+   background-color: burlywood;
+   margin-top: 10%;
+   margin-left: 30%;
+}
+.user-data{
+    margin-left: 35%;
+    margin-top: 50px
+}
+.button{
+    margin-left: 60px;
+    margin-top: 30px;
+}
+button{
+     background: #6a0dad;
+    color: white;
+    width: 80px;
+    height: 35px;
+    border-radius: 8px;
+    border: none;
+}
+input{
+    background-color: aqua;
+    height: 25px;
+    border-radius: 8px;
+    margin-top: 50px;
+    margin-right: 20px;
+}
